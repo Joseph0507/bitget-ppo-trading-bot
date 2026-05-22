@@ -1,0 +1,10 @@
+# 가상환경 및 캐시
+venv/
+__pycache__/
+
+# 환경변수 (API 키 보호)
+.env
+*.csv
+*.parquet
+# AI 훈련 가중치 (용량이 너무 크면 깃허브에 안 올라갈 수 있음, 선택사항)
+# best_ppo_agent.pth
